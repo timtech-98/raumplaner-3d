@@ -4,6 +4,8 @@
 
 Eine Wohnung im Browser einrichten: im Grundriss planen und sofort in 3D sehen, ob alles passt.
 
+**[Direkt im Browser ausprobieren](https://timtech-98.github.io/raumplaner-3d/)**
+
 ![3D-Ansicht der Beispielwohnung](docs/wohnung.webp)
 
 ## Wofür das gut ist
